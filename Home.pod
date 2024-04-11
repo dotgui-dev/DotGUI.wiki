@@ -1,3 +1,5 @@
-Welcome to the Blackout wiki!
+=head1 Welcome to the BlackoutWiki!
 
-I honestly don't think we need a wiki,but I will just document Blackouts features, games and more.
+I honestly don't think we need a wiki, but I will just document Blackout's features, games and more.
+
+We currently have games and 1 tool, which is BlackoutSearch.
