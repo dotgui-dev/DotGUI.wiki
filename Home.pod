@@ -1,4 +1,4 @@
-=head1 Welcome to the BlackoutWiki!
+=head1 Welcome to BlackoutWiki!
 
 I honestly don't think we need a wiki, but I will just document Blackout's features, games and more.
 
