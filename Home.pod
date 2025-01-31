@@ -2,4 +2,4 @@
 
 I honestly don't think we need a wiki, but I will just document Blackout's features, games and more.
 
-We currently have games and 1 tool, which is BlackoutSearch.
+We currently have games and 5 tools, which are Blackout Search, Virtual x86, Thirty Dollar Website, Nvidia Geforce Now, and VScode.
